@@ -24,7 +24,17 @@
 | **Sprint 3** |  7 a 9  | Módulos avanzados restantes, pruebas, dashboard y entrega final | • Completar el **dashboard** y los módulos avanzados restantes.<br>• Verificar la calidad del sistema mediante **pruebas unitarias, de integración y de aceptación**.                                | **90 %**  |
 | **Cierre**   |   10    | Sustentación y retroalimentación final                          | • Despliegue final (Docker), presentación del sistema funcional y entrega de documentación completa.                                                                                                 | **100 %** |
 
----
+## Tecnologías usadas en el para desarrollar el proyecto
+
+| Capa                 | Tecnología                                                   | Herramienta de apoyo      |
+| :------------------- | :----------------------------------------------------------- | :------------------------ |
+| Frontend             | Angular (rutas, servicios, HttpClient, interceptors, guards) | LazyVim, vs code          |
+| Backend              | Java con Spring Boot, Spring Security y JWT                  | IntelliJ IDEA Open Source |
+| Base de datos        | MySQL                                                        | pgAdmin , Xampp           |
+| Diseño               | Prototipo de interfaces                                      | Figma                     |
+| Control de versiones | Git con ramas y Pull Requests                                | GitHub                    |
+| Pruebas              | JUnit y pruebas de API                                       | Bruno API Client, Postman |
+| Calidad              | Análisis estático                                            | SonarLint y SonarQube     |
 
 ---
 
