@@ -36,6 +36,20 @@
 | Pruebas              | JUnit y pruebas de API                                       | Bruno API Client, Postman |
 | Calidad              | Análisis estático                                            | SonarLint y SonarQube     |
 
+## 📂 Documentación del Proyecto
+
+> [!TIP]
+> 📘 **[Documentación General y Alcance](./docs/README.md)** — Visión global y requerimientos.
+
+> [!NOTE]
+> ⚙️ **[Arquitectura Backend](./backend/README.md)** — APIs, base de datos y lógica de servidor.
+
+> [!IMPORTANT]
+> 🎨 **[Guía Frontend](./frontend/README.md)** — Interfaz de usuario, componentes y estilos.
+
+> [!CAUTION]
+> 🐳 **[Despliegue con Docker](./docker/README.md)** — Contenedores y configuración de entorno.
+
 ---
 
 # Guía de Flujo de Trabajo con Git y GitHub
