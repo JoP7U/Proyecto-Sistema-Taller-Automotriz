@@ -1,0 +1,19 @@
+# En taller-backend
+
+target/
+
+.idea/
+
+*.log
+
+.env
+
+# En taller-frontend
+
+node_modules/
+
+dist/
+
+.angular/
+
+.env
