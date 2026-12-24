@@ -2,10 +2,10 @@ package pe.edu.taller.repository;
 
 
 import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;
 import pe.edu.taller.entity.Cliente;
 
-import java.awt.print.Pageable;
 
 public interface ClienteRepository extends JpaRepository<Cliente, Long> {
     //documento unico
